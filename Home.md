@@ -17,3 +17,7 @@ Switch module accepts Digital I/O and PWM output
 
 The firmware is written using VS code + Platformio
 The "html_pages" directory contain a Vite project used for use Taliwind 3.0 css
+
+Reference pages:
+
+[[Switch]]
