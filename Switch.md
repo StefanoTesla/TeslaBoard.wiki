@@ -69,3 +69,22 @@ Where:
 WARNING: ESP32 accept 3.3V max in input! use a Clean Contact to prevent a damage
 
 ***
+### How set a PWM Output Switch
+
+For setting up an Ascom Switch as PWM output, you just need to put this code
+
+`  Switch[x].pin = y;`
+
+`  Switch[x].analog = true;`
+
+Where:
+
+- x is the switch name start from 0 to _MAX_SWTICH_ID_ - 1
+- y is the GPIO where you will plug the output in according to your board pinout
+
+Firmware will apply automatically a different PWM channel to each pin, but remind:
+
+- all ESP32 (except some gpio) can all be PWM output, but esp32 have a maximum of 16 pwm channles.
+
+For the moment all the pwm are with a 5kHz frequency with a resolution of 10bit, in total you will have a range from 0 to 1023.
+***
