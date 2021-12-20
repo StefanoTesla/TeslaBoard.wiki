@@ -8,10 +8,10 @@ My dome is actually a rolling roof, so no sync or slaving operation are implemen
 
 For my motorization I choosed a sliding gate motor, for this reason my Dome need 4 gpio to work:
 
-- Open Input (GPIO 13)
-- Close Input (GPIO 12)
-- Halt Output (for stop the motor in case of emergency) (GPIO 2)
-- Start Output (GPIO 5)
+- Open Input (GPIO 34)
+- Close Input (GPIO 35)
+- Halt Output (for stop the motor in case of emergency) (GPIO 4)
+- Start Output (GPIO 16)
 
 
 If you want you can add this gpio in the switch setup just to show it, if you try to use GPIO 13 and 12 as output in the Switch, setting will be overwrited by the dome.
