@@ -95,3 +95,11 @@ Firmware will apply automatically a different PWM channel to each pin, but remin
 
 For the moment all the pwm are with a 5kHz frequency with a resolution of 10bit, in total you will have a range from 0 to 1023.
 ***
+
+
+### How change Switch name and description
+
+You can easily do it from web browser, accessing to the web browser with the IP board, From the top header go to the Switch page, at the bottom of the page there's a buttom "Switch Setting" click there and you will be redirected to a page where you will have input field.
+Change name and description, and click the save buttom.
+
+This data will be stored in a setup.txt file on the esp32 flash, yo will never lost data until you wil flash the data partition on your esp32, if you plain that you can recover the file simply via http://ipaddres/setup.txt
