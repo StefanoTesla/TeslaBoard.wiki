@@ -20,4 +20,4 @@ The "html_pages" directory contain a Vite project used for use Taliwind 3.0 css
 
 Reference pages:
 
-[[Switch]]
+[[Switch]] [[Dome]]
