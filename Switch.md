@@ -1,4 +1,4 @@
-#Introduction to Ascom Switch
+# Introduction to Ascom Switch
 
 Ascom switch is used in obsevatory, and olso in mobile station, for turn on/off some devices, think about dew heater, flat box, or any thing you want, 
 If your software support Ascom Switch you can olso read the state of an input, to be sure if do some action or not, if you want to build a flatbox, this board can help you using Ascom Switch as pwm output, only in the last time Ascom introduced CoverCalibration object, but the majority parts of software use Flat Field as Ascom Switch or in each two ways, so for the moment, CoverCalibration Device is not managed from this board.
