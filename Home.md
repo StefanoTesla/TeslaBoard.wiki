@@ -10,3 +10,7 @@ Each two devices are recognized form ascom aplacha, no usb connectio or driver a
 The last stable version 1.2.3 works fine and need help from you to find bugs!
 
 WiFi Manager for first connection or connection to WiFi fail, automatic reconnection in case of disconnection
+
+
+Dome handle only rolling roof
+Switch module accepts Digital I/O and PWM output
