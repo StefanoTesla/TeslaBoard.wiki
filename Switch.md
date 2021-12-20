@@ -65,7 +65,8 @@ Where:
 - x is the switch name start from 0 to _MAX_SWTICH_ID_ - 1
 - y is the GPIO where you will plug the output
 
-WARNING: ESP32 accept 3.3V max in input! use a Clean Contact to prevent a damage
+**WARNING: ESP32 accept 3.3V max in input! use a Clean Contact to prevent a damage**
+**WARNING: The input will be setted as normal input witouth any pullup/pulldown internal resistor!**
 
 ***
 ### How set a PWM Output Switch
