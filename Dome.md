@@ -14,7 +14,7 @@ For my motorization I choosed a sliding gate motor, for this reason my Dome need
 - Start Output (GPIO 5)
 
 
-If you want you can add this gpio in the switch setup just to show it, if you try to use GPIO 13 and 12 as output in the Switch, setting will be overwrited by the dome
+If you want you can add this gpio in the switch setup just to show it, if you try to use GPIO 13 and 12 as output in the Switch, setting will be overwrited by the dome.
 
 
 Having only the Start output I cannot decide in wich direction go, but:
